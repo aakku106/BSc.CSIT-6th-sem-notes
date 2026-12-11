@@ -6,6 +6,11 @@ module.exports = async (data) => {
   if (baseUrl && !baseUrl.startsWith("http")) {
     baseUrl = "https://" + baseUrl;
   }
+  // Site URLs are built by concatenating baseUrl with root-relative paths, so
+  // it must end with a slash to avoid `.../notes//feed.xml`.
+  if (baseUrl && !baseUrl.endsWith("/")) {
+    baseUrl += "/";
+  }
   // posix: true keeps forward slashes on Windows, where these paths are
   // split on "/" and used as URLs (see #416).
   let themeStyle =

@@ -7,7 +7,7 @@ eleventyExcludeFromCollections: true
     {% for page in collections.all %}
         {% if not page.data.hide %}
         <url>
-            <loc>{{ meta.siteBaseUrl }}{{ page.url | url }}</loc>
+            <loc>{{ meta.siteBaseUrl }}{{ page.url.slice(1) }}</loc>
             <lastmod>{%if page.data.updated %}{{ page.data.updated | dateToZulu }}{%else%}{{ page.date | dateToZulu }}{%endif%}</lastmod>
         </url>
         {% endif %}

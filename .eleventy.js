@@ -10,6 +10,11 @@ const nodePath = require("path");
 
 const FAVICON_SOURCE = "./src/site/favicon.svg";
 const FAVICON_NORMALIZED = "./.cache/favicon.normalized.svg";
+// GitHub Pages serves this project site from a subpath. Eleventy's pathPrefix
+// takes care of URLs in HTML attributes; inline script URLs and files written
+// outside the template pipeline (manifest.webmanifest) need it added manually.
+const SITE_PATH_PREFIX = "/BSc.CSIT-6th-sem-notes/";
+const MANIFEST_OUTPUT = "./dist/manifest.webmanifest";
 normalizeFavicon(FAVICON_SOURCE, FAVICON_NORMALIZED);
 const tocPlugin = require("eleventy-plugin-nesting-toc");
 const { parse } = require("node-html-parser");
@@ -858,6 +863,27 @@ module.exports = function(eleventyConfig) {
       console.log(`[image] Image optimization complete`);
       pendingImageJobs.length = 0;
     }
+    // The favicon plugin writes manifest icon paths as domain-root URLs, which
+    // break on a project site served from a subpath.
+    if (fs.existsSync(MANIFEST_OUTPUT)) {
+      try {
+        const manifest = JSON.parse(fs.readFileSync(MANIFEST_OUTPUT, "utf8"));
+        if (Array.isArray(manifest.icons)) {
+          for (const icon of manifest.icons) {
+            if (
+              icon.src &&
+              icon.src.startsWith("/") &&
+              !icon.src.startsWith(SITE_PATH_PREFIX)
+            ) {
+              icon.src = SITE_PATH_PREFIX.replace(/\/$/, "") + icon.src;
+            }
+          }
+          fs.writeFileSync(MANIFEST_OUTPUT, JSON.stringify(manifest));
+        }
+      } catch {
+        // A malformed manifest should never fail the build.
+      }
+    }
   });
   eleventyConfig.addWatchTarget(FAVICON_SOURCE);
   eleventyConfig.addPlugin(faviconsPlugin, { outputDir: "dist" });
@@ -907,6 +933,7 @@ module.exports = function(eleventyConfig) {
   userEleventySetup(eleventyConfig);
 
   return {
+    pathPrefix: SITE_PATH_PREFIX,
     dir: {
       input: "src/site",
       output: "dist",

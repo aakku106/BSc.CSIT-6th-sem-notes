@@ -14,3 +14,7 @@ updates:
         # For slugify, ignore all updates.
       - dependency-name: "@11ty/eleventy-plugin-rss"
         versions: [ "^1.2.0" ]
+      - dependency-name: "markdown-it-mathjax3"
+        # v5 loads MathJax synchronously through deasync and runs the Eleventy
+        # build out of memory (3 GB heap limit in CI).
+        update-types: [ "version-update:semver-major" ]

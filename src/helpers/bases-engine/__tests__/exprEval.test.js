@@ -91,8 +91,8 @@ describe("exprEval", () => {
 					mtime: "2024-06-01",
 				},
 			};
-			expect(evaluate("file.ctime", note)).toBe("2024-01-01");
-			expect(evaluate("file.mtime", note)).toBe("2024-06-01");
+			expect(evaluate("file.ctime", note)).toEqual(new Date(2024, 0, 1));
+			expect(evaluate("file.mtime", note)).toEqual(new Date(2024, 5, 1));
 		});
 	});
 

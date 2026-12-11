@@ -189,7 +189,7 @@ describe("renderViews", () => {
 		it("renders arrays joined with comma-space", () => {
 			const rows = [
 				makeRow("Test", "/notes/test/", {
-					tags: ["fiction", "classic"],
+					genres: ["fiction", "classic"],
 				}),
 			];
 			const result = renderViews(
@@ -198,7 +198,7 @@ describe("renderViews", () => {
 						{
 							type: "table",
 							name: "Arrays",
-							order: ["file.name", "tags"],
+							order: ["file.name", "genres"],
 						},
 						rows,
 					),
