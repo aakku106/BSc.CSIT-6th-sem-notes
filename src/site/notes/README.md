@@ -51,7 +51,7 @@ The highest-signal documents in the repo are the **exam-analysis notes** — top
 
 - **Software Engineering** → [[SE/EXAM\|`SE/EXAM.md`]]
 - **Technical Writing** → [`TW/EXXAM.md`](TW/EXXAM.md) _(note the intentional double-X filename)_
-- **Compiler Design & Construction** → [[CDC/InternalExams/Exam\|`CDC/InternalExams/Exam.md`]]
+- **Compiler Design & Construction** → [[CDC/Exam\|`CDC/InternalExams/Exam.md`]]
 
 ---
 
