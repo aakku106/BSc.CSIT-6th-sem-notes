@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/e-com/exam/","tags":["exam","e-com","analysis"],"noteIcon":"","dg-note-properties":{"Subject":"[[E-commerce]]","Topic":"Important Questions Analysis","Sets Analyzed":["[[E-Com/Old_sets/2081|2081]]","[[E-Com/Old_sets/2080|2080]]","[[E-Com/Old_sets/2079|2079]]","[[E-Com/Old_sets/2078|2078]]","[[E-Com/Old_sets/2076|2076]]"],"tags":["exam","e-com","analysis"]}}
+{"dg-publish":true,"permalink":"/e-com/exam/","tags":["exam","e-com","analysis"],"noteIcon":"","dg-note-properties":{"Course":"[[BSc.CSIT]]","Subject":"[[E-commerce]]","Topic":"Important Questions Analysis","Sets Analyzed":["[[E-Com/Old_sets/2081|2081]]","[[E-Com/Old_sets/2080|2080]]","[[E-Com/Old_sets/2079|2079]]","[[E-Com/Old_sets/2078|2078]]","[[E-Com/Old_sets/2076|2076]]"],"tags":["exam","e-com","analysis"]}}
 ---
 
 
