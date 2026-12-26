@@ -318,11 +318,7 @@
 
     async function init() {
         // Fetch search index (browser caches based on query param)
-        const docs = await fetch('{{ "/searchIndex.json" | url }}?v={{meta.buildDate|isoDate}}').then(r => r.json());
-        const BASE_PATH = "{{ '/' | url }}";
-        docs.forEach((doc) => {
-            if (doc.url) doc.url = BASE_PATH + doc.url.replace(/^\/+/, "");
-        });
+        const docs = await fetch('/searchIndex.json?v={{meta.buildDate|isoDate}}').then(r => r.json());
         const index = createIndex(docs);
         window.docs = docs;
         window.index = index;
