@@ -94,6 +94,16 @@
         "showLabels": false,
         "hideSidebar": true
       }
+    },
+    "dg-timestamps": {
+      "settings": {
+        "showCreated": true,
+        "showUpdated": true,
+        "position": "top",
+        "showOnHome": true,
+        "timestampFormat": "MMM dd, yyyy h:mm a",
+        "dateFormat": "MMM dd, yyyy"
+      }
     }
   }
 }
