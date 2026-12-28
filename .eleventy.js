@@ -13,7 +13,7 @@ const FAVICON_NORMALIZED = "./.cache/favicon.normalized.svg";
 // GitHub Pages serves this project site from a subpath. Eleventy's pathPrefix
 // takes care of URLs in HTML attributes; inline script URLs and files written
 // outside the template pipeline (manifest.webmanifest) need it added manually.
-const SITE_PATH_PREFIX = "/BSc.CSIT-6th-sem-notes/";
+const SITE_PATH_PREFIX = "/csit/";
 const MANIFEST_OUTPUT = "./dist/manifest.webmanifest";
 normalizeFavicon(FAVICON_SOURCE, FAVICON_NORMALIZED);
 const tocPlugin = require("eleventy-plugin-nesting-toc");
