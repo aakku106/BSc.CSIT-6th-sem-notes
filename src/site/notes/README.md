@@ -20,7 +20,7 @@ This repository is a personal **study vault and practice workspace** for the **B
 
 Everything is organized in **one vault** (`BSc.CSIT`) with one folder per semester:
 
-- **📚 Course notes & syllabi** — structured Obsidian notes per subject with official syllabus breakdowns.
+- **📚 Course notes & syllabi** — structured Obsidian notes per subject, including the official **2079 curriculum** syllabus extracted for all 55 subjects across the 8 semesters.
 - **🗂 Past exam papers (Old_sets)** — scanned/typed TU question papers organized by Nepali Bikram Sambat (BS) year.
 - **💻 Practice code** — independent C# / .NET projects under `6th_sem/DOTNET/`.
 
@@ -34,16 +34,16 @@ Everything is organized in **one vault** (`BSc.CSIT`) with one folder per semest
 
 | Semester | Folder | Hub Note | Status |
 | -------- | ------ | -------- | ------ |
-| 1st Semester | `1st_sem/` | [`1st_sem/1st_sem.md`](1st_sem/1st_sem.md) | Materials pending |
-| 2nd Semester | `2nd_sem/` | [`2nd_sem/2nd_sem.md`](2nd_sem/2nd_sem.md) | Materials pending |
-| 3rd Semester | `3rd_sem/` | [`3rd_sem/3rd_sem.md`](3rd_sem/3rd_sem.md) | Materials pending |
-| 4th Semester | `4th_sem/` | [`4th_sem/4th_sem.md`](4th_sem/4th_sem.md) | Materials pending |
-| 5th Semester | `5th_sem/` | [`5th_sem/5th_sem.md`](5th_sem/5th_sem.md) | Materials pending |
+| 1st Semester | `1st_sem/` | [`1st_sem/1st_sem.md`](1st_sem/1st_sem.md) | Syllabus available |
+| 2nd Semester | `2nd_sem/` | [`2nd_sem/2nd_sem.md`](2nd_sem/2nd_sem.md) | Syllabus available |
+| 3rd Semester | `3rd_sem/` | [`3rd_sem/3rd_sem.md`](3rd_sem/3rd_sem.md) | Syllabus available |
+| 4th Semester | `4th_sem/` | [`4th_sem/4th_sem.md`](4th_sem/4th_sem.md) | Syllabus available |
+| 5th Semester | `5th_sem/` | [`5th_sem/5th_sem.md`](5th_sem/5th_sem.md) | Syllabus available |
 | **6th Semester** | **`6th_sem/`** | **[`6th_sem/6th_sem.md`](6th_sem/6th_sem.md)** | **Available · Batch 2080 · 2083 BS** |
-| 7th Semester | `7th_sem/` | [`7th_sem/7th_sem.md`](7th_sem/7th_sem.md) | Materials pending |
-| 8th Semester | `8th_sem/` | [`8th_sem/8th_sem.md`](8th_sem/8th_sem.md) | Materials pending |
+| 7th Semester | `7th_sem/` | [`7th_sem/7th_sem.md`](7th_sem/7th_sem.md) | Syllabus available |
+| 8th Semester | `8th_sem/` | [`8th_sem/8th_sem.md`](8th_sem/8th_sem.md) | Syllabus available |
 
-All semester hubs link back to the master hub [`BSc.CSIT.md`](BSc.CSIT.md) (the website home page).
+All semester hubs link back to the master hub [`BSc.CSIT.md`](BSc.CSIT.md) (the website home page). Every subject now has a subject hub and a `Syllabus.md` extracted from the official 2079 syllabus/grading PDF (kept at the repo root as `B.Sc_.-CSIT-Syllabus-Grading_2079.pdf`); 6th semester also has notes, past papers, exam analysis, and labs.
 
 ---
 
@@ -80,9 +80,13 @@ The highest-signal documents are the **exam-analysis notes** — topic-wise freq
 ├── README.md                   # This file
 ├── AGENTS.md                   # Agent & contributor guidance
 │
+├── B.Sc_.-CSIT-Syllabus-Grading_2079.pdf   # Official 2079 syllabus source
+│
 ├── 1st_sem/                    # One folder per semester
-│   └── 1st_sem.md              # Semester hub (materials pending)
-├── 2nd_sem/ ... 5th_sem/ ... 7th_sem/ ... 8th_sem/   # Same pattern
+│   ├── 1st_sem.md              # Semester hub (subjects + syllabus links)
+│   ├── <Subject>.md            # Subject hub
+│   └── <Subject>/Syllabus.md   # Official 2079 syllabus
+├── 2nd_sem/ ... 5th_sem/ ... 7th_sem/ ... 8th_sem/   # Same pattern (syllabi extracted)
 │
 ├── 6th_sem/                    # 6TH SEMESTER (available)
 │   ├── 6th_sem.md              # Semester hub

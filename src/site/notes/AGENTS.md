@@ -4,7 +4,7 @@
 
 # AGENTS.md
 
-Personal **BSc.CSIT (TU Nepal, Batch 2080)** study vault by Adarasha Gaihre (aakku106). One Obsidian vault covering all 8 semesters (6th semester content is currently populated; other semesters are placeholders). It mixes course notes (syllabi + past exam papers) with practice C#/.NET code. It is a knowledge base and learning scratch space, **not a shipped application** — treat the .NET code as teaching snippets, not production.
+Personal **BSc.CSIT (TU Nepal, Batch 2080)** study vault by Adarasha Gaihre (aakku106). One Obsidian vault covering all 8 semesters: official 2079 curriculum syllabi are extracted for every subject, while 6th semester also has notes, past exam papers, exam analysis, and labs. It mixes course notes (syllabi + past exam papers) with practice C#/.NET code. It is a knowledge base and learning scratch space, **not a shipped application** — treat the .NET code as teaching snippets, not production.
 
 - Vault repo: `aakku106/BSc.CSIT` (renamed from `Bec.CSit_6th_sem`)
 - Website repo: `aakku106/csit` (renamed from `BSc.CSIT-6th-sem-notes`), published at `https://www.adarashagaihre.com.np/csit/`
@@ -16,13 +16,14 @@ Course content/syllabus may change over time and notes are not guaranteed up to 
 - **Root**
   - `BSc.CSIT.md` — master hub and the **single website home page** (`dg-home: true` only here).
   - `README.md`, `AGENTS.md` — repo documentation (published as `/readme/` and `/agents/`).
+  - `B.Sc_.-CSIT-Syllabus-Grading_2079.pdf` — official 2079 BSc.CSIT syllabus and grading PDF (source for the extracted `Syllabus.md` notes).
   - `1st_sem/` … `8th_sem/` — one folder per semester.
-  - `6th_sem/` — currently populated semester.
 - **Each semester folder** `<nth>_sem/`
-  - `<nth>_sem.md` — semester hub note linking all subject hubs (also links back to `[[BSc.CSIT]]`).
-  - `<Subject>.md` — subject hub note (lives inside the semester folder, e.g. `6th_sem/CDC.md`).
-  - `<Subject>/` — subject materials (e.g. `6th_sem/CDC/`): `Syllabus.md`, `Old_sets/`, notes, `LAB/`, code.
-  - Empty/unpopulated semesters contain only their placeholder hub note (`dg-publish: true`, "materials pending").
+  - `<nth>_sem.md` — semester hub note listing subjects, codes, type, hubs, and syllabus links (also links back to `[[BSc.CSIT]]`).
+  - `<Subject>.md` — subject hub note (lives inside the semester folder, e.g. `6th_sem/CDC.md`, `1st_sem/Introduction to Information Technology.md`).
+  - `<Subject>/` — subject materials (e.g. `6th_sem/CDC/`, `1st_sem/IIT/`): every subject has `Syllabus.md`; 6th semester also has `Old_sets/`, notes, `LAB/`, and code.
+  - For 1st–5th, 7th, and 8th semesters, hub stems are the **full course titles** from the 2079 PDF and folder names are short subject codes (e.g. `1st_sem/Introduction to Information Technology.md` + `1st_sem/IIT/Syllabus.md`). The semester hub table is the authoritative list of all subjects and folders.
+  - Extracted syllabus notes use `Topic: "Syllabus"`, `Year: "2079"`, no `Batch` field, and preserve the source unit structure (`## Unit N. Title (X Hrs.)`). Do not alter existing 6th-semester syllabus files, which are curated separately with source links.
 - **6th semester subjects/paths**
   - `6th_sem/CDC/` (Compiler Design & Construction), hub `6th_sem/CDC.md`, exam analysis `6th_sem/CDC/Exam.md`
   - `6th_sem/DOTNET/`, hub `6th_sem/DotNet.md`, exam analysis `6th_sem/DOTNET/EXAM.md`
@@ -32,7 +33,7 @@ Course content/syllabus may change over time and notes are not guaranteed up to 
   - `6th_sem/TW/`, hub `6th_sem/Technical Writing.md`, exam analysis `6th_sem/TW/EXAM.md`
 - **Exam analysis** = highest-signal "what to read" notes (topic-wise frequency over old sets with priority tiers):
   - `6th_sem/SE/EXAM.md`, `6th_sem/TW/EXAM.md`, `6th_sem/CDC/Exam.md`, `6th_sem/DOTNET/EXAM.md`, `6th_sem/E-Com/EXAM.md`, `6th_sem/E-Gov/EXAM.md`
-- **Notes are Obsidian**: use YAML frontmatter (`Course: "[[BSc.CSIT]]"`, `Semester: 6`, `Batch: "2080"`, `Year: "2083"`, `tags`) and `[[wikilink]]` cross-references (incl. anchors like `[[6th_sem/CDC/Syllabus#Unit X]]`). Match this style in new notes; do not convert links to plain markdown.
+- **Notes are Obsidian**: use YAML frontmatter (`Course: "[[BSc.CSIT]]"`, `Semester: 6`, `Batch: "2080"`, `Year: "2083"`, `tags`; new 2079 syllabi use `Year: "2079"` without `Batch`) and `[[wikilink]]` cross-references (incl. anchors like `[[6th_sem/CDC/Syllabus#Unit X]]`). Match this style in new notes; do not convert links to plain markdown.
 - **Always use full vault-relative paths in wikilinks** — e.g. `[[6th_sem/CDC/Syllabus]]`, not `[[Syllabus]]`. Add `Semester: <n>` to new semester/subject notes and put them in the matching `<nth>_sem/` folder. The Digital Garden site resolves links from `src/site/notes/` by exact path, so unprefixed/short links break on the website.
 - **Publishing**: add `dg-publish: true` to notes that should appear on the website. Only `BSc.CSIT.md` has `dg-home: true`. The Digital Garden plugin publishes to the `csit` repo, where the Eleventy site lives under `src/site/notes/` (mirrors this vault's relative paths).
 
