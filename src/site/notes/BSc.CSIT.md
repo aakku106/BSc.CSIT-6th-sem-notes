@@ -25,6 +25,6 @@ Study notes, past exam papers, and practice material for the **BSc.CSIT** progra
 ## How this vault is organized
 
 - Every semester has its own folder (`1st_sem/` … `8th_sem/`) with a semester hub note inside it.
-- Inside each semester folder, every subject has its own folder plus a subject hub note (e.g. `6th_sem/CDC.md` + `6th_sem/CDC/`), and every subject has a `Syllabus.md` extracted from the official 2079 curriculum (source PDF: `B.Sc_.-CSIT-Syllabus-Grading_2079.pdf`).
+- Inside each semester folder, every subject has its own folder plus a subject hub note (e.g. `6th_sem/CDC.md` + `6th_sem/CDC/`), and every subject has a `Syllabus.md` extracted from the official 2079 curriculum (source PDF: `assets/B.Sc_.-CSIT-Syllabus-Grading_2079.pdf`; extraction tools: `assets/tools/`).
 - 6th semester additionally includes `EXAM.md` (exam analysis / priority topics), `Old_sets/` (past TU question papers by BS year), notes, labs, and code.
 - Links use full vault paths (e.g. `[[6th_sem/CDC/Syllabus|Syllabus]]`) so they work both in Obsidian and on the published website.

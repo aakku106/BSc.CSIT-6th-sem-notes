@@ -9,6 +9,7 @@ Eleventy 3 "Digital Garden" site (Obsidian Digital Garden template) publishing t
 - Notes use **single-line JSON frontmatter** (e.g. `{"dg-publish":true,"permalink":"/6th-sem/tw/syllabus/","tags":["syllabus","exam","tw"],...}`) — keep this shape, do not reformat to block YAML. `\|` must stay escaped inside strings; `src/helpers/matterOptions.js` strips it before YAML parse.
 - `permalink:` in frontmatter sets the URL (trailing slash). Omit it and the note falls back to the layout default `/notes/<fileSlug>/` (`src/site/_includes/layouts/note.njk`). The note tagged `gardenEntry` (`BSc.CSIT.md`) becomes the site home at `/`. New-semester subject hubs live at `/<nth>-sem/<folder-slug>/` and their syllabi at `/<nth>-sem/<folder-slug>/syllabus/` (folder slugs from `@sindresorhus/slugify`, e.g. `1st-sem/iit/`, `5th-sem/web-tech/`).
 - `src/site/notes/README.md` (`/readme/`) and `src/site/notes/AGENTS.md` (`/agents/`) are **published notes** carrying vault-style guidance — treat them as content, not repo instructions (their layout tree and claims do not match this repo).
+- The vault's `assets/` folder (source syllabus PDF, `assets/README.md`, and `assets/tools/` extraction/sync scripts) is intentionally **not** mirrored into `src/site/notes/`; only the published notes/docs are synced via `assets/tools/sync_site.py`.
 - Filenames carry intentional typos (`Software Engenearing.md`, `Mode_I.md`, `NotificationServive.cs`) that permalinks and wikilinks depend on — never "fix"/rename them.
 
 ## Links: the dead-link gotcha

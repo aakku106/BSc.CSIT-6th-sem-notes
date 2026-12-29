@@ -16,7 +16,7 @@ Course content/syllabus may change over time and notes are not guaranteed up to 
 - **Root**
   - `BSc.CSIT.md` — master hub and the **single website home page** (`dg-home: true` only here).
   - `README.md`, `AGENTS.md` — repo documentation (published as `/readme/` and `/agents/`).
-  - `B.Sc_.-CSIT-Syllabus-Grading_2079.pdf` — official 2079 BSc.CSIT syllabus and grading PDF (source for the extracted `Syllabus.md` notes).
+  - `assets/` — source material and tooling, **not copied to the published site**: `assets/B.Sc_.-CSIT-Syllabus-Grading_2079.pdf` (official 2079 syllabus/grading PDF), `assets/README.md` (workflow), and `assets/tools/` (`extract_syllabus.py`, `parse_syllabus.py`, `build_syllabi.py`, `sync_site.py`, `folder_slugs.json`). Regenerate all non-6th syllabi/hubs with `python3 assets/tools/extract_syllabus.py` (add `--check` to verify without writing); the generator is tailored to the 2079 PDF layout, so update `COURSES`/formatting helpers if the curriculum PDF changes.
   - `1st_sem/` … `8th_sem/` — one folder per semester.
 - **Each semester folder** `<nth>_sem/`
   - `<nth>_sem.md` — semester hub note listing subjects, codes, type, hubs, and syllabus links (also links back to `[[BSc.CSIT]]`).
@@ -56,6 +56,7 @@ Code lives under `6th_sem/DOTNET/` as multiple independent projects — there is
 ## Toolchain
 
 - Requires **.NET 10 SDK** (`net10.0`); `dotnet --version` is `10.0.301` on this machine.
+- Syllabus extraction requires Python 3 and Poppler's `pdftotext`; see `assets/README.md`.
 - Not an app-prod repo: no lint/test/CI config exists for the vault. Build is the only verification step for code.
 - Obsidian vault: `.obsidian/` holds editor settings/themes/plugins (Digital Garden token lives in gitignored `data.json`), no note content.
 - Known filename typos are **intentional and self-consistent** — don't "fix" them: `Software Engenearing.md` (hub), `Mode_I.md` (SE set), `NotificationServive.cs`. Note `TW/EXAM.md` is the normal spelling.

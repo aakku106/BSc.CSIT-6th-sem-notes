@@ -21,6 +21,7 @@ This repository is a personal **study vault and practice workspace** for the **B
 Everything is organized in **one vault** (`BSc.CSIT`) with one folder per semester:
 
 - **📚 Course notes & syllabi** — structured Obsidian notes per subject, including the official **2079 curriculum** syllabus extracted for all 55 subjects across the 8 semesters.
+- **🛠 Syllabus extraction tools** — the source PDF and the Python scripts used to regenerate the syllabus notes live in `assets/` (see `assets/README.md`).
 - **🗂 Past exam papers (Old_sets)** — scanned/typed TU question papers organized by Nepali Bikram Sambat (BS) year.
 - **💻 Practice code** — independent C# / .NET projects under `6th_sem/DOTNET/`.
 
@@ -43,7 +44,7 @@ Everything is organized in **one vault** (`BSc.CSIT`) with one folder per semest
 | 7th Semester | `7th_sem/` | [`7th_sem/7th_sem.md`](7th_sem/7th_sem.md) | Syllabus available |
 | 8th Semester | `8th_sem/` | [`8th_sem/8th_sem.md`](8th_sem/8th_sem.md) | Syllabus available |
 
-All semester hubs link back to the master hub [`BSc.CSIT.md`](BSc.CSIT.md) (the website home page). Every subject now has a subject hub and a `Syllabus.md` extracted from the official 2079 syllabus/grading PDF (kept at the repo root as `B.Sc_.-CSIT-Syllabus-Grading_2079.pdf`); 6th semester also has notes, past papers, exam analysis, and labs.
+All semester hubs link back to the master hub [`BSc.CSIT.md`](BSc.CSIT.md) (the website home page). Every subject now has a subject hub and a `Syllabus.md` extracted from the official 2079 syllabus/grading PDF (kept in `assets/` with the extraction tools); 6th semester also has notes, past papers, exam analysis, and labs.
 
 ---
 
@@ -80,7 +81,10 @@ The highest-signal documents are the **exam-analysis notes** — topic-wise freq
 ├── README.md                   # This file
 ├── AGENTS.md                   # Agent & contributor guidance
 │
-├── B.Sc_.-CSIT-Syllabus-Grading_2079.pdf   # Official 2079 syllabus source
+├── assets/
+│   ├── B.Sc_.-CSIT-Syllabus-Grading_2079.pdf   # Official 2079 syllabus source
+│   ├── README.md               # How to regenerate the syllabus notes
+│   └── tools/                  # PDF → Markdown extractor + site sync scripts
 │
 ├── 1st_sem/                    # One folder per semester
 │   ├── 1st_sem.md              # Semester hub (subjects + syllabus links)
@@ -163,6 +167,7 @@ cd 6th_sem/DOTNET/Day1 && dotnet build
 - **.NET 10 SDK** (`net10.0` target). Developed on `dotnet --version` `10.0.301`.
 - **Build** is the only code verification step — there is **no lint / test / CI** configuration for the .NET projects.
 - **Obsidian Vault** — open the repo root in [Obsidian](https://obsidian.md/).
+- **Syllabus extractor** — Python 3 + Poppler (`pdftotext`); see `assets/README.md` for regeneration commands.
 - **Website** — the published Digital Garden site is generated from the `dg-publish: true` notes by the Digital Garden plugin into the `csit` repo.
 
 ---
